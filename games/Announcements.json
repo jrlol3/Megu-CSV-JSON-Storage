@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795856455635,
+  "timestamp": 1795942853169,
   "games": [
     {
       "title": "First Introductions",
@@ -28454,7 +28454,7 @@
       "pings": [
         "1170826716571238410"
       ],
-      "time": "<t:1795633200:F>",
+      "time": "<t:1795978800:F>",
       "public": true,
       "creator": "= One Guy ="
     },
@@ -28487,7 +28487,7 @@
       "pings": [
         "1170826784862908661"
       ],
-      "time": "<t:1795906800:F>",
+      "time": "<t:1795915800:F>",
       "public": true,
       "creator": "Valerie Knight | Emgry"
     },
@@ -28668,7 +28668,7 @@
       "pings": [
         "1170826620869808248"
       ],
-      "time": "<t:1795953600:F>",
+      "time": "<t:1795957200:F>",
       "public": true,
       "creator": "Ludo Mallory | Xiro"
     },
@@ -28731,6 +28731,68 @@
       "time": "<t:1795881600:F>",
       "public": true,
       "creator": "Zoe - 42"
+    },
+    {
+      "title": "Heroes' End / Ripplith Trials: The Heart of a Crown, the Seizing of the Three Moon's Grace",
+      "postedAt": 1795888542608,
+      "link": "https://discord.com/channels/1169852846083153941/1170183729856135250/1576295538813567097",
+      "pings": [],
+      "time": "<t:1796004000:F>",
+      "public": false,
+      "creator": "= S☆ldier ="
+    },
+    {
+      "title": "[Grief] Trials of the Moon",
+      "postedAt": 1795910913535,
+      "link": "https://discord.com/channels/1169852846083153941/1170183729856135250/1576389369281904731",
+      "pings": [],
+      "time": "<t:1795978800:F>",
+      "public": false,
+      "creator": "Patricia Fortune"
+    },
+    {
+      "title": "Karsbren: Clash beneath the Frigid Wasteland",
+      "postedAt": 1795919494713,
+      "link": "https://discord.com/channels/1169852846083153941/1170183705231376434/1576425361351245846",
+      "pings": [
+        "1170826620869808248"
+      ],
+      "time": "<t:1796079660:F>",
+      "public": true,
+      "creator": "zzApollo | Gabite"
+    },
+    {
+      "title": "[Nothing Between Everything] What Lies Between Us",
+      "postedAt": 1795924401485,
+      "link": "https://discord.com/channels/1169852846083153941/1170183705231376434/1576445941844541441",
+      "pings": [
+        "1170826784862908661"
+      ],
+      "time": "<t:1796169600:F>",
+      "public": true,
+      "creator": "==Bounty Hunters=="
+    },
+    {
+      "title": "[Heroes' End] The Beast Advances",
+      "postedAt": 1795935629814,
+      "link": "https://discord.com/channels/1169852846083153941/1170183705231376434/1576493036870049924",
+      "pings": [
+        "1170826716571238410"
+      ],
+      "time": "<t:1796083200:F>",
+      "public": true,
+      "creator": "zzGalahad"
+    },
+    {
+      "title": "[Hero’s Journey] A Ranger’s Quarry",
+      "postedAt": 1795942647602,
+      "link": "https://discord.com/channels/1169852846083153941/1170183705231376434/1576522471606329345",
+      "pings": [
+        "1170826784862908661"
+      ],
+      "time": "<t:1795989600:F>",
+      "public": true,
+      "creator": "Gialos Athanasios"
     }
   ]
 }
