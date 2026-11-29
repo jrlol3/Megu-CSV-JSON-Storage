@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795863618517,
+  "timestamp": 1795950015405,
   "approvals": [
     {
       "user": "samikazuki",
@@ -164,7 +164,7 @@
       "character": "Jane \"The Shadow\" Winter"
     },
     {
-      "user": "driventoburn",
+      "user": "oathweave",
       "approver": "desyov",
       "date": 1699916760654,
       "character": "Please submit the one you sent to me in DMs in <#1170106162360877148>. However"
@@ -194,7 +194,7 @@
       "character": "Gabu"
     },
     {
-      "user": "driventoburn",
+      "user": "oathweave",
       "approver": "nut_wizard",
       "date": 1699988717038,
       "character": "Roy"
@@ -272,7 +272,7 @@
       "character": "Kurso"
     },
     {
-      "user": "driventoburn",
+      "user": "oathweave",
       "approver": "desyov",
       "date": 1700646185807,
       "character": "Noah"
@@ -428,7 +428,7 @@
       "character": "Grün"
     },
     {
-      "user": "driventoburn",
+      "user": "oathweave",
       "approver": "nut_wizard",
       "date": 1703716868003,
       "character": "Locke"
@@ -464,7 +464,7 @@
       "character": "You begin play with 3 Fabula Points! Other than that"
     },
     {
-      "user": "driventoburn",
+      "user": "oathweave",
       "approver": "nut_wizard",
       "date": 1704506167946,
       "character": "Arthur Fynn"
@@ -8028,6 +8028,12 @@
       "approver": "sleepy_bernkastel",
       "date": 1795757533719,
       "character": "Bianca Belushi"
+    },
+    {
+      "user": "yoshimage",
+      "approver": "sleepy_bernkastel",
+      "date": 1795918238783,
+      "character": "Serena Ansaze"
     }
   ]
 }
