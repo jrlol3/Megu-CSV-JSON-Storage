@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795856455658,
+  "timestamp": 1795942853190,
   "masters": {
     "@desyov": {
       "username": "@desyov",
@@ -18,7 +18,7 @@
     "@pidgeon": {
       "username": "@pidgeon",
       "id": "153330975575769088",
-      "gameCount": 143,
+      "gameCount": 145,
       "tier": "GM: World Builder - T2",
       "inGuild": true
     },
@@ -316,6 +316,13 @@
       "tier": null,
       "inGuild": false
     },
+    "@paradigm.42": {
+      "username": "@paradigm.42",
+      "id": "465582019150217226",
+      "gameCount": 8,
+      "tier": "GM: Storyteller - T1",
+      "inGuild": true
+    },
     "@saruno": {
       "username": "@saruno",
       "id": "140811574737764352",
@@ -327,13 +334,6 @@
       "username": "@nut_wizard",
       "id": "594008151779573762",
       "gameCount": 8,
-      "tier": "GM: Storyteller - T1",
-      "inGuild": true
-    },
-    "@paradigm.42": {
-      "username": "@paradigm.42",
-      "id": "465582019150217226",
-      "gameCount": 7,
       "tier": "GM: Storyteller - T1",
       "inGuild": true
     },
