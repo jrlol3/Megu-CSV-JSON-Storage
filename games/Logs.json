@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795856455644,
+  "timestamp": 1795942853179,
   "logs": [
     {
       "master": "@desyov",
@@ -35662,6 +35662,50 @@
         "@asimplehatter as Frederick"
       ],
       "masterId": "283019070578753536"
+    },
+    {
+      "master": "@pidgeon",
+      "title": "[Heroes' End] Breusen burns tonight.",
+      "postedAt": 1795867357999,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1576206684123168802",
+      "players": [
+        "@soggy_saltine Amaranth",
+        "@schwertaria Yuel",
+        "@missingpath Felicity",
+        "@honeydewmelons Azra",
+        "@emgry Alois",
+        "@sirgabite Apollo"
+      ],
+      "masterId": "153330975575769088"
+    },
+    {
+      "master": "@pidgeon",
+      "title": "[Heroes' End] Incarnate Fury",
+      "postedAt": 1795867718098,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1576208194487848966",
+      "players": [
+        "@emgry Alois",
+        "@hellion Rajke",
+        "@sleepy_bernkastel Théodore",
+        "@nikolaim. Noen",
+        "@mutemissy Natalia",
+        "<@!223265921727201280> Lyssa"
+      ],
+      "masterId": "153330975575769088"
+    },
+    {
+      "master": "@paradigm.42",
+      "title": "[Heroes' End] Pouring Silver",
+      "postedAt": 1795912766455,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1576397140991807743",
+      "players": [
+        "@mike_miguel_michael as Heliodoro",
+        "@seraphim as Cole",
+        "@facinarose as Anabella",
+        "@letiana as Metzli",
+        "@nikkimp as Marianna"
+      ],
+      "masterId": "465582019150217226"
     }
   ]
 }
