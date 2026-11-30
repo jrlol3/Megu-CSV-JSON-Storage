@@ -1,5 +1,5 @@
 {
-  "timestamp": 1795942853179,
+  "timestamp": 1796029259576,
   "logs": [
     {
       "master": "@desyov",
@@ -35706,6 +35706,36 @@
         "@nikkimp as Marianna"
       ],
       "masterId": "465582019150217226"
+    },
+    {
+      "master": "@solotic.",
+      "title": "Heroes' End: The Sanctum of Tiamat - Slack Water",
+      "postedAt": 1796003392375,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1576777253650567312",
+      "players": [
+        "@missingpath as Quincy",
+        "@pidgeon as Akali",
+        "@someperson2094 as Nuni",
+        "@squidlover23 as Franz",
+        "@nikolaim. as Dujom",
+        "@r10 as Sirius"
+      ],
+      "masterId": "384371410576998401"
+    },
+    {
+      "master": "@angrykitsu",
+      "title": "[Grief] Trials of the Moon",
+      "postedAt": 1796004648591,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1576782522602229811",
+      "players": [
+        "@akinotamashii as Hoshi",
+        "@eleesehn as Saki",
+        "@incognegro as Dominic",
+        "@letiana as Antigone",
+        "@solaceinfire as Mizuki",
+        "@sleepy_bernkastel as Asahi"
+      ],
+      "masterId": "169795599758131200"
     }
   ]
 }
