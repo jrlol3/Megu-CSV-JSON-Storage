@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796036414563,
+  "timestamp": 1796122817329,
   "approvals": [
     {
       "user": "samikazuki",
@@ -8034,6 +8034,30 @@
       "approver": "sleepy_bernkastel",
       "date": 1795918238783,
       "character": "Serena Ansaze"
+    },
+    {
+      "user": "galen876",
+      "approver": "sleepy_bernkastel",
+      "date": 1796106886922,
+      "character": "Maro Bellgrave"
+    },
+    {
+      "user": "yoshimage",
+      "approver": "sleepy_bernkastel",
+      "date": 1796107915991,
+      "character": "Rowan Sondergaard"
+    },
+    {
+      "user": "facinarose",
+      "approver": "sleepy_bernkastel",
+      "date": 1796110311585,
+      "character": "A Fractured Echo of a Final Song"
+    },
+    {
+      "user": "billyscrannerx",
+      "approver": "sleepy_bernkastel",
+      "date": 1796112288542,
+      "character": "The Mad Hunter"
     }
   ]
 }
