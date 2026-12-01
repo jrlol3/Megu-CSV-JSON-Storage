@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796029259576,
+  "timestamp": 1796115656419,
   "logs": [
     {
       "master": "@desyov",
@@ -35736,6 +35736,17 @@
         "@sleepy_bernkastel as Asahi"
       ],
       "masterId": "169795599758131200"
+    },
+    {
+      "master": "@rastamufasa",
+      "title": "The Wonder of U",
+      "postedAt": 1796079714267,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1577097370867470338",
+      "players": [
+        "@hellion as Rajke",
+        "@schwertaria Yuel"
+      ],
+      "masterId": "283019070578753536"
     }
   ]
 }
