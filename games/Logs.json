@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796115656419,
+  "timestamp": 1796202050718,
   "logs": [
     {
       "master": "@desyov",
@@ -35747,6 +35747,61 @@
         "@schwertaria Yuel"
       ],
       "masterId": "283019070578753536"
+    },
+    {
+      "master": "@2naf1sh",
+      "title": "[Hero's Journey] A Ranger's Quarry",
+      "postedAt": 1796143091363,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1577363193674727435",
+      "players": [
+        "@nikkimp as Aile",
+        "@asimplehatter as Frederick",
+        "@aznrcmp as Orizuma",
+        "@han69 as Garmir"
+      ],
+      "masterId": "365605862615810049"
+    },
+    {
+      "master": "@xchronos",
+      "title": "[Tales from the Gulch] KATSHITUASHKU",
+      "postedAt": 1796160067128,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1577434395193909358",
+      "players": [
+        "@mutemissy as Tessa",
+        "@acetwinelf as Thyra Greco",
+        "@drafter42 as Ardia",
+        "@corsair_hellcat as Bianca Belushi",
+        "@agentdj as Nyx"
+      ],
+      "masterId": "164529173379940352"
+    },
+    {
+      "master": "@pidgeon",
+      "title": "[Heroes' End] The Beast Advances",
+      "postedAt": 1796174514153,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1577494990408384534",
+      "players": [
+        "@kategeeper Merlin",
+        "@han69 Renard",
+        "@aznrcmp Rococo",
+        "@lenpendragon Felicia",
+        "@r10 Sirius",
+        "@hangedmantarot Ray"
+      ],
+      "masterId": "153330975575769088"
+    },
+    {
+      "master": "@seraphim",
+      "title": "[The Sound of Static] A Concert Unmuted",
+      "postedAt": 1796182189737,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1577527184141197474",
+      "players": [
+        "@missingpath as Quincy",
+        "@sleepy_bernkastel as Poppy",
+        "@mutemissy as Maria",
+        "@xavieremix as NULL"
+      ],
+      "masterId": "108744783031185408"
     }
   ]
 }
