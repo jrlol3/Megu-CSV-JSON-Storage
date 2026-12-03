@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796202050731,
+  "timestamp": 1796288451997,
   "masters": {
     "@desyov": {
       "username": "@desyov",
@@ -232,19 +232,19 @@
       "tier": "GM: Storyteller - T1",
       "inGuild": true
     },
+    "@xchronos": {
+      "username": "@xchronos",
+      "id": "164529173379940352",
+      "gameCount": 14,
+      "tier": "GM: Apprentice - T0",
+      "inGuild": true
+    },
     "@vievinvalor": {
       "username": "@vievinvalor",
       "id": "169054863978790913",
       "gameCount": 14,
       "tier": null,
       "inGuild": false
-    },
-    "@xchronos": {
-      "username": "@xchronos",
-      "id": "164529173379940352",
-      "gameCount": 13,
-      "tier": "GM: Apprentice - T0",
-      "inGuild": true
     },
     "@sunny.something": {
       "username": "@sunny.something",
@@ -309,12 +309,12 @@
       "tier": "GM: Storyteller - T1",
       "inGuild": true
     },
-    "@katen_m": {
-      "username": "@katen_m",
+    "@aehnomaly": {
+      "username": "@aehnomaly",
       "id": "404317967585640451",
       "gameCount": 9,
       "tier": null,
-      "inGuild": false
+      "inGuild": true
     },
     "@paradigm.42": {
       "username": "@paradigm.42",
@@ -529,6 +529,13 @@
     "@maxfish": {
       "username": "@maxfish",
       "id": "334461167504195594",
+      "gameCount": 1,
+      "tier": "GM: Apprentice - T0",
+      "inGuild": true
+    },
+    "@averysoftsheep": {
+      "username": "@averysoftsheep",
+      "id": "101802998677663744",
       "gameCount": 1,
       "tier": "GM: Apprentice - T0",
       "inGuild": true
