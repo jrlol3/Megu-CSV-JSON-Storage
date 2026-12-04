@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796288451974,
+  "timestamp": 1796374858195,
   "games": [
     {
       "title": "First Introductions",
@@ -28993,6 +28993,24 @@
       "time": "<t:1796950800:F>",
       "public": false,
       "creator": "= Perseus Akalakos ="
+    },
+    {
+      "title": "Kaiway Trials: Tychon vs. The Goldhearted",
+      "postedAt": 1796341698808,
+      "link": "https://discord.com/channels/1169852846083153941/1170183729856135250/1578196213675597920",
+      "pings": [],
+      "time": "<t:1796342406:F>",
+      "public": false,
+      "creator": "= Dr. Faust  ="
+    },
+    {
+      "title": "Mirror of the Soul",
+      "postedAt": 1796342642086,
+      "link": "https://discord.com/channels/1169852846083153941/1170183729856135250/1578200170070417711",
+      "pings": [],
+      "time": "<t:1796767200:F>",
+      "public": false,
+      "creator": "= Brandr ="
     }
   ]
 }
