@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796288451997,
+  "timestamp": 1796374858282,
   "masters": {
     "@desyov": {
       "username": "@desyov",
@@ -251,7 +251,7 @@
       "id": "181195525914230784",
       "gameCount": 12,
       "tier": null,
-      "inGuild": false
+      "inGuild": true
     },
     "@someperson2094": {
       "username": "@someperson2094",
