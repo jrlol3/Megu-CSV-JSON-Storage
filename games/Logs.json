@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796374858269,
+  "timestamp": 1796461256826,
   "logs": [
     {
       "master": "@desyov",
@@ -35832,6 +35832,33 @@
         "@solaceinfire as Mizuki"
       ],
       "masterId": "101802998677663744"
+    },
+    {
+      "master": "@sirgabite",
+      "title": "Karsbren: Clash Beneath the Frigid Wasteland",
+      "postedAt": 1796418802985,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1578519612033605774",
+      "players": [
+        "@mike_miguel_michael as Vidar",
+        "@rastamufasa as Zion",
+        "@mutemissy as Selene",
+        "@leplep as Midori",
+        "@bookie as Nattigan",
+        "@yoshimage as Serena"
+      ],
+      "masterId": "80826834912018432"
+    },
+    {
+      "master": "@incognegro",
+      "title": "Heroes' End - The Three Tribulations: Siwu I",
+      "postedAt": 1796443227871,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1578622057430650932",
+      "players": [
+        "@enderten as Siwu",
+        "@emgry as Hiya",
+        "@honeydewmelons as Shenrui"
+      ],
+      "masterId": "118899054179516417"
     }
   ]
 }
