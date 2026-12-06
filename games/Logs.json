@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796461256826,
+  "timestamp": 1796547657778,
   "logs": [
     {
       "master": "@desyov",
@@ -35859,6 +35859,19 @@
         "@honeydewmelons as Shenrui"
       ],
       "masterId": "118899054179516417"
+    },
+    {
+      "master": "@h4lcy0n_d4ys",
+      "title": "[Darktide] The Gilligan",
+      "postedAt": 1796528497100,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1578979702499188747",
+      "players": [
+        "@corsair_hellcat Hannah",
+        "@someperson2094 As Sage",
+        "@drafter42 As Lyra",
+        "@han69 As Dustin"
+      ],
+      "masterId": "284550031674048524"
     }
   ]
 }
