@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796461256813,
+  "timestamp": 1796547657768,
   "games": [
     {
       "title": "First Introductions",
@@ -28913,7 +28913,7 @@
       "creator": "zzTheWatcher | Xiro"
     },
     {
-      "title": "[Firwood] The Realm Out of Time",
+      "title": "Heroes' End : The Realm Out of Time",
       "postedAt": 1796221899797,
       "link": "https://discord.com/channels/1169852846083153941/1170183729856135250/1577693740204556330",
       "pings": [],
@@ -29029,6 +29029,62 @@
       "time": "<t:1796493600:F>",
       "public": false,
       "creator": "=- The Calamity -="
+    },
+    {
+      "title": "[The Power of Ideas] Demonstration Gone Wrong",
+      "postedAt": 1796513441118,
+      "link": "https://discord.com/channels/1169852846083153941/1170183705231376434/1578916553133400266",
+      "pings": [
+        "1170826554914373652"
+      ],
+      "time": "<t:1796860800:F>",
+      "public": true,
+      "creator": "zzXinghan | Chronos"
+    },
+    {
+      "title": "Hero's End: The Right to Rebellion: Perseus Akalakos",
+      "postedAt": 1796515050200,
+      "link": "https://discord.com/channels/1169852846083153941/1170183705231376434/1578923302112460862",
+      "pings": [
+        "1170826716571238410",
+        "1170826784862908661"
+      ],
+      "time": "<t:1797206400:F>",
+      "public": true,
+      "creator": "ZzHenrik type shit"
+    },
+    {
+      "title": "[Heroes' End] [Nothing Between Everything] What It Means to Empty Nothing",
+      "postedAt": 1796530138880,
+      "link": "https://discord.com/channels/1169852846083153941/1170183705231376434/1578986588623343756",
+      "pings": [
+        "1170826784862908661"
+      ],
+      "time": "<t:1796947200:F>",
+      "public": true,
+      "creator": "Erin-31"
+    },
+    {
+      "title": "[The Horrors of Smoke and Coal] The Fires of Innovation",
+      "postedAt": 1796531729597,
+      "link": "https://discord.com/channels/1169852846083153941/1170183705231376434/1578993260574150781",
+      "pings": [
+        "1170826716571238410"
+      ],
+      "time": "<t:1796572800:F>",
+      "public": true,
+      "creator": "= Ars 0 ="
+    },
+    {
+      "title": "[The Horrors of Smoke and Coal] ...Are Stoked Through the Coals of War",
+      "postedAt": 1796534261039,
+      "link": "https://discord.com/channels/1169852846083153941/1170183705231376434/1579003878211457085",
+      "pings": [
+        "1170826716571238410"
+      ],
+      "time": "<t:1796601600:F>",
+      "public": true,
+      "creator": "= Ars 0 ="
     }
   ]
 }
