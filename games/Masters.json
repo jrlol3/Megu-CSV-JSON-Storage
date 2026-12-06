@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796461256839,
+  "timestamp": 1796547657792,
   "masters": {
     "@desyov": {
       "username": "@desyov",
@@ -491,6 +491,13 @@
       "tier": "GM: Apprentice - T0",
       "inGuild": true
     },
+    "@h4lcy0n_d4ys": {
+      "username": "@h4lcy0n_d4ys",
+      "id": "284550031674048524",
+      "gameCount": 2,
+      "tier": "GM: Apprentice - T0",
+      "inGuild": true
+    },
     "@arte_abstrata": {
       "username": "@arte_abstrata",
       "id": "351605715632390174",
@@ -543,13 +550,6 @@
     "@soggy_saltine": {
       "username": "@soggy_saltine",
       "id": "560244151258578964",
-      "gameCount": 1,
-      "tier": "GM: Apprentice - T0",
-      "inGuild": true
-    },
-    "@h4lcy0n_d4ys": {
-      "username": "@h4lcy0n_d4ys",
-      "id": "284550031674048524",
       "gameCount": 1,
       "tier": "GM: Apprentice - T0",
       "inGuild": true
