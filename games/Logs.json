@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796547657778,
+  "timestamp": 1796634058829,
   "logs": [
     {
       "master": "@desyov",
@@ -35872,6 +35872,34 @@
         "@han69 As Dustin"
       ],
       "masterId": "284550031674048524"
+    },
+    {
+      "master": "@samikazuki",
+      "title": "[Susanoo's Wrath] Tribulation of The Raging Storm (Pt. 1 and 2)",
+      "postedAt": 1796608973176,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1579317243626651649",
+      "players": [
+        "@galen876 as Xing Wei",
+        "@xavieremix as Lock",
+        "@doctor_temmie as Baaxee",
+        "@nikolaim. as Noir"
+      ],
+      "masterId": "173547590694993920"
+    },
+    {
+      "master": "@rastamufasa",
+      "title": "[Heroe's End] A Gathering of Minds",
+      "postedAt": 1796615030061,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1579342648043376751",
+      "players": [
+        "@angrykitsu as Rhea",
+        "@incognegro as Bion",
+        "@hellion as Alethra",
+        "@brooms as Thyreos",
+        "@caelum_blue as Aello",
+        "@pidgeon as Loxias"
+      ],
+      "masterId": "283019070578753536"
     }
   ]
 }
