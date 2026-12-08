@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796634058829,
+  "timestamp": 1796720454328,
   "logs": [
     {
       "master": "@desyov",
@@ -35900,6 +35900,17 @@
         "@pidgeon as Loxias"
       ],
       "masterId": "283019070578753536"
+    },
+    {
+      "master": "@incognegro",
+      "title": "[The Art of War] Extraction: Izumi",
+      "postedAt": 1796699204370,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1579695700684439719",
+      "players": [
+        "@kategeeper as Izumi",
+        "@xchronos as Xinghan"
+      ],
+      "masterId": "118899054179516417"
     }
   ]
 }
