@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796720454328,
+  "timestamp": 1796806856400,
   "logs": [
     {
       "master": "@desyov",
@@ -35911,6 +35911,33 @@
         "@xchronos as Xinghan"
       ],
       "masterId": "118899054179516417"
+    },
+    {
+      "master": "@angrykitsu",
+      "title": "[Silence of the Soga] False Regency",
+      "postedAt": 1796748743599,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1579903483270799482",
+      "players": [
+        "@fluffbet as Takano Akiyama",
+        "@sussy_arata as Ishikawa Shishiro",
+        "@solaceinfire as Mizuki",
+        "@averysoftsheep as Yuanmin",
+        "@pidgeon as Horizon",
+        "",
+        "Approximately one hour warning! Taking care of a couple errands before game, so the sheet will be posted in around half an hour"
+      ],
+      "masterId": "169795599758131200"
+    },
+    {
+      "master": "@2naf1sh",
+      "title": "Mirror of the Soul",
+      "postedAt": 1796781443727,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1580040637548331051",
+      "players": [
+        "@mike_miguel_michael as Vidar",
+        "@samikazuki as Hamra"
+      ],
+      "masterId": "365605862615810049"
     }
   ]
 }
