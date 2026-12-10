@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796806856400,
+  "timestamp": 1796893253005,
   "logs": [
     {
       "master": "@desyov",
@@ -35938,6 +35938,45 @@
         "@samikazuki as Hamra"
       ],
       "masterId": "365605862615810049"
+    },
+    {
+      "master": "@angrykitsu",
+      "title": "Heroes' End: Keeping Secrets",
+      "postedAt": 1796846417741,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1580313158315282484",
+      "players": [
+        "@incognegro as Dominic",
+        "@letiana as Antigone",
+        "@eleesehn as Saki",
+        "@akinotamashii as Hoshi",
+        "@galen876 as Uto Masahide",
+        "@sleepy_bernkastel as Asahi"
+      ],
+      "masterId": "169795599758131200"
+    },
+    {
+      "master": "@enderten",
+      "title": "[Krampusnacht] Wisps of Smoke",
+      "postedAt": 1796877253584,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1580442493215055926",
+      "players": [
+        "@mutemissy as Viliana",
+        "@eleesehn as Saki",
+        "@schwertaria as Fein",
+        "@mike_miguel_michael as Vidar"
+      ],
+      "masterId": "206900071055228930"
+    },
+    {
+      "master": "@incognegro",
+      "title": "[The Art of War] Extraction: Absalom",
+      "postedAt": 1796877608890,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1580443983476170873",
+      "players": [
+        "@han69 as Absalom",
+        "@aehnomaly as Beryl"
+      ],
+      "masterId": "118899054179516417"
     }
   ]
 }
