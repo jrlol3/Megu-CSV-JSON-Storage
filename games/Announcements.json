@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796979652939,
+  "timestamp": 1797066056053,
   "games": [
     {
       "title": "First Introductions",
@@ -29042,7 +29042,7 @@
       "creator": "zzXinghan | Chronos"
     },
     {
-      "title": "Hero's End: The Right to Rebellion: Perseus Akalakos",
+      "title": "Heroes' End: The Right to Rebellion: Perseus Akalakos",
       "postedAt": 1796515050200,
       "link": "https://discord.com/channels/1169852846083153941/1170183705231376434/1578923302112460862",
       "pings": [
@@ -29306,6 +29306,37 @@
       "time": "<t:1797102000:F>",
       "public": true,
       "creator": "zz #NOELNATION?"
+    },
+    {
+      "title": "[Heroes' End] Preparations",
+      "postedAt": 1796994361968,
+      "link": "https://discord.com/channels/1169852846083153941/1170183705231376434/1580933681378234560",
+      "pings": [
+        "1170826620869808248"
+      ],
+      "time": "<t:1797112800:F>",
+      "public": true,
+      "creator": "Aello Aidóni🪶| Caelum"
+    },
+    {
+      "title": "On Parole",
+      "postedAt": 1797041054816,
+      "link": "https://discord.com/channels/1169852846083153941/1170183705231376434/1581129525377372264",
+      "pings": [
+        "1170826784862908661"
+      ],
+      "time": "<t:1797375600:F>",
+      "public": true,
+      "creator": "Dr Henry Calvin"
+    },
+    {
+      "title": "Heroes' End: Neo Nezmira",
+      "postedAt": 1797051159705,
+      "link": "https://discord.com/channels/1169852846083153941/1170183729856135250/1581171908353728586",
+      "pings": [],
+      "time": "<t:1797051616:F>",
+      "public": false,
+      "creator": "Abadd☆n 😈"
     }
   ]
 }
