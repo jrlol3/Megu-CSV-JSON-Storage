@@ -1,5 +1,5 @@
 {
-  "timestamp": 1796979652960,
+  "timestamp": 1797066056064,
   "logs": [
     {
       "master": "@desyov",
@@ -36097,6 +36097,32 @@
         "@h4lcy0n_d4ys as Anise"
       ],
       "masterId": "419689143443128321"
+    },
+    {
+      "master": "@h4lcy0n_d4ys",
+      "title": "[Dogs of War] One off a Kind",
+      "postedAt": 1797044274368,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1581143029157466165",
+      "players": [
+        "@caelum_blue as Koda",
+        "@vitordallman489 as Val Tamboia",
+        "@kategeeper as Kris",
+        "@billyscrannerx as Suha Avanti",
+        "@corsair_hellcat as Bianca Belushi",
+        "@someperson2094 as Homura"
+      ],
+      "masterId": "284550031674048524"
+    },
+    {
+      "master": "@incognegro",
+      "title": "[The Art of War] Extraction: Jing",
+      "postedAt": 1797051347835,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1581172697428402197",
+      "players": [
+        "@soggy_saltine as Jing",
+        "@enderten as Siwu"
+      ],
+      "masterId": "118899054179516417"
     }
   ]
 }
