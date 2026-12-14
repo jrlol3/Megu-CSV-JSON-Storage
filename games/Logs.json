@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797152450711,
+  "timestamp": 1797238860640,
   "logs": [
     {
       "master": "@desyov",
@@ -36121,6 +36121,34 @@
       "players": [
         "@soggy_saltine as Jing",
         "@enderten as Siwu"
+      ],
+      "masterId": "118899054179516417"
+    },
+    {
+      "master": "@themattroid",
+      "title": "[A day in the life of an agent] On the Beat",
+      "postedAt": 1797205869118,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1581820806663770163",
+      "players": [
+        "@Lyra Kerlan as Scion Arabella Atent",
+        "@ZzKibu as Patricia",
+        "@zzAki as Kaelen",
+        "@zzHomie as Herb",
+        "@Billy         Scranner as Nike"
+      ],
+      "masterId": "193553881249087488"
+    },
+    {
+      "master": "@incognegro",
+      "title": "The Terrior of Nuclain",
+      "postedAt": 1797227519427,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1581911614641147965",
+      "players": [
+        "@eleesehn as Elodie",
+        "@oleamollevampie as Madeline",
+        "@twilightkiller as Horizon",
+        "@maxfish as Ciro",
+        "@missingpath as Felix"
       ],
       "masterId": "118899054179516417"
     }
