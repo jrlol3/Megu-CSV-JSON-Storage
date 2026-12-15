@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797159616304,
+  "timestamp": 1797332413000,
   "approvals": [
     {
       "user": "samikazuki",
@@ -8094,6 +8094,12 @@
       "approver": "sleepy_bernkastel",
       "date": 1796933878488,
       "character": "Thomas \"Tommy Two-Shot\" Wainwright"
+    },
+    {
+      "user": "angrykitsu",
+      "approver": "sleepy_bernkastel",
+      "date": 1797227181486,
+      "character": "Corrin de Molie"
     }
   ]
 }
