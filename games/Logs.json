@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797238860640,
+  "timestamp": 1797325255314,
   "logs": [
     {
       "master": "@desyov",
@@ -36151,6 +36151,66 @@
         "@missingpath as Felix"
       ],
       "masterId": "118899054179516417"
+    },
+    {
+      "master": "@rastamufasa",
+      "title": "[Heroes' End] The Right to Rebellion: Perseus Akalakos - A",
+      "postedAt": 1797240390033,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1581965597875511306",
+      "players": [
+        "@zacsper as Dante Sterling",
+        "@redhaart as Emile Ripley",
+        "@emgry as Riri",
+        "@letiana as Erin Shephard",
+        "@sirgabite as Apollo Marinelli",
+        "@hellion as Rajke"
+      ],
+      "masterId": "283019070578753536"
+    },
+    {
+      "master": "@solotic.",
+      "title": "[Heroes' End] The Right to Rebellion: Perseus Akalakos - C",
+      "postedAt": 1797306937413,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1582244717817499819",
+      "players": [
+        "@lenpendragon as Felecia",
+        "@angrykitsu as Liberation",
+        "@kategeeper as Merlin",
+        "@enderten as Siwu",
+        "@akinotamashii as Penny",
+        "@xchronos as Xinghan"
+      ],
+      "masterId": "384371410576998401"
+    },
+    {
+      "master": "@solotic.",
+      "title": "Heroes' End: Best of the Worst",
+      "postedAt": 1797307197564,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1582245808970145854",
+      "players": [
+        "@bookie as Nattigan",
+        "@h4lcy0n_d4ys as Delilah",
+        "@seraphim as Cole",
+        "@drafter42 as Lyra",
+        "@mike_miguel_michael as Vidar",
+        "@angrykitsu as Rhea"
+      ],
+      "masterId": "384371410576998401"
+    },
+    {
+      "master": "@solotic.",
+      "title": "Heroes' End: Let the Hunt Begin",
+      "postedAt": 1797307715022,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1582247979346165892",
+      "players": [
+        "@akinotamashii as Penny",
+        "@missingpath as Quincy",
+        "@facinarose as Mervei",
+        "@eleesehn as Valissa",
+        "@enderten as Siwu",
+        "@yoshimage as Rowan"
+      ],
+      "masterId": "384371410576998401"
     }
   ]
 }
