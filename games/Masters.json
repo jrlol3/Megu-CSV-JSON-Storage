@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797238860657,
+  "timestamp": 1797325255327,
   "masters": {
     "@desyov": {
       "username": "@desyov",
@@ -60,7 +60,7 @@
     "@rastamufasa": {
       "username": "@rastamufasa",
       "id": "283019070578753536",
-      "gameCount": 91,
+      "gameCount": 92,
       "tier": "GM: Reality Shaper - T3",
       "inGuild": true
     },
@@ -155,6 +155,13 @@
       "tier": "GM: World Builder - T2",
       "inGuild": true
     },
+    "@solotic.": {
+      "username": "@solotic.",
+      "id": "384371410576998401",
+      "gameCount": 38,
+      "tier": "GM: Storyteller - T1",
+      "inGuild": true
+    },
     "@xirozean": {
       "username": "@xirozean",
       "id": "194579940992221187",
@@ -168,13 +175,6 @@
       "gameCount": 36,
       "tier": null,
       "inGuild": false
-    },
-    "@solotic.": {
-      "username": "@solotic.",
-      "id": "384371410576998401",
-      "gameCount": 35,
-      "tier": "GM: Storyteller - T1",
-      "inGuild": true
     },
     "@phosphophyllite0": {
       "username": "@phosphophyllite0",
