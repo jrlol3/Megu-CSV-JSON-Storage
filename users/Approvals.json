@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797332413000,
+  "timestamp": 1797418816248,
   "approvals": [
     {
       "user": "samikazuki",
@@ -6494,7 +6494,7 @@
       "character": "Alysone The Shadow"
     },
     {
-      "user": "mivilux",
+      "user": "mivitron",
       "approver": "sleepy_bernkastel",
       "date": 1771205924185,
       "character": "Nikki Lovemoon"
@@ -8100,6 +8100,36 @@
       "approver": "sleepy_bernkastel",
       "date": 1797227181486,
       "character": "Corrin de Molie"
+    },
+    {
+      "user": "akinotamashii",
+      "approver": "sleepy_bernkastel",
+      "date": 1797367654699,
+      "character": "Sika"
+    },
+    {
+      "user": "mutemissy",
+      "approver": "sleepy_bernkastel",
+      "date": 1797368358011,
+      "character": "Dreamer of Nightmares Rejecting Reality"
+    },
+    {
+      "user": "enderten",
+      "approver": "sirgabite",
+      "date": 1797369432470,
+      "character": "Norman Wohlstedt"
+    },
+    {
+      "user": "kategeeper",
+      "approver": "sleepy_bernkastel",
+      "date": 1797369770567,
+      "character": "Artoria August Horatio"
+    },
+    {
+      "user": "agentdj",
+      "approver": "sleepy_bernkastel",
+      "date": 1797375270354,
+      "character": "Mesmer(ize)"
     }
   ]
 }
