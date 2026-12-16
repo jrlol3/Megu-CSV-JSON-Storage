@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797325255327,
+  "timestamp": 1797411652586,
   "masters": {
     "@desyov": {
       "username": "@desyov",
@@ -29,17 +29,17 @@
       "tier": "GM: World Builder - T2",
       "inGuild": true
     },
-    "@angrykitsu": {
-      "username": "@angrykitsu",
-      "id": "169795599758131200",
+    "@seraphim": {
+      "username": "@seraphim",
+      "id": "108744783031185408",
       "gameCount": 137,
       "tier": "GM: World Builder - T2",
       "inGuild": true
     },
-    "@seraphim": {
-      "username": "@seraphim",
-      "id": "108744783031185408",
-      "gameCount": 134,
+    "@angrykitsu": {
+      "username": "@angrykitsu",
+      "id": "169795599758131200",
+      "gameCount": 137,
       "tier": "GM: World Builder - T2",
       "inGuild": true
     },
@@ -60,7 +60,7 @@
     "@rastamufasa": {
       "username": "@rastamufasa",
       "id": "283019070578753536",
-      "gameCount": 92,
+      "gameCount": 93,
       "tier": "GM: Reality Shaper - T3",
       "inGuild": true
     },
