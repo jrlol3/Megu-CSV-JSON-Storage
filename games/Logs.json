@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797325255314,
+  "timestamp": 1797411652570,
   "logs": [
     {
       "master": "@desyov",
@@ -36211,6 +36211,62 @@
         "@yoshimage as Rowan"
       ],
       "masterId": "384371410576998401"
+    },
+    {
+      "master": "@rastamufasa",
+      "title": "[Heroes' End] The Hypocrisy of Freedom",
+      "postedAt": 1797334769920,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1582361455813202052",
+      "players": [
+        "@sleepy_bernkastel as Theodore Pascal",
+        "@hellion as Rajke Kolev",
+        "@angrykitsu as Liberation",
+        "@aznrcmp as Lyssa",
+        "@honeydewmelons as Azra",
+        "@iamthorium as Gadget"
+      ],
+      "masterId": "283019070578753536"
+    },
+    {
+      "master": "@seraphim",
+      "title": "[The Horrors of Smoke and Coal] The Fires of Innovation",
+      "postedAt": 1797371625987,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1582516041362178189",
+      "players": [
+        "@sussy_arata as Aston",
+        "@akinotamashii as Penny",
+        "@eleesehn as Valissa",
+        "@solaceinfire as Melinoe",
+        "@facinarose as Mervei",
+        "@yoshimage as Rowan"
+      ],
+      "masterId": "108744783031185408"
+    },
+    {
+      "master": "@seraphim",
+      "title": "[The Horrors of Smoke and Coal] ...Are Stoked Through the Coals of War",
+      "postedAt": 1797371778877,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1582516682629451800",
+      "players": [
+        "@missingpath as Quincy",
+        "@mutemissy as Maria",
+        "@enderten as Siwu",
+        "@nikolaim. as Sterling",
+        "@emgry as Valerie",
+        "@sleepy_bernkastel as Poppy"
+      ],
+      "masterId": "108744783031185408"
+    },
+    {
+      "master": "@seraphim",
+      "title": "[The Horrors of Smoke and Coal] Project Evalkina",
+      "postedAt": 1797371880998,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1582517110955970621",
+      "players": [
+        "@sussy_arata as Aston",
+        "@akinotamashii as Penny"
+      ],
+      "masterId": "108744783031185408"
     }
   ]
 }
