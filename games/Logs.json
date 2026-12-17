@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797411652570,
+  "timestamp": 1797498054962,
   "logs": [
     {
       "master": "@desyov",
@@ -36267,6 +36267,67 @@
         "@akinotamashii as Penny"
       ],
       "masterId": "108744783031185408"
+    },
+    {
+      "master": "@angrykitsu",
+      "title": "Call to Action",
+      "postedAt": 1797439905456,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1582802426212258003",
+      "players": [
+        "@oleamollevampie as Chieko",
+        "@galen876 as Masahide",
+        "@fluffbet as Akiyama",
+        "@solaceinfire as Mizuki",
+        "@letiana as Antigone"
+      ],
+      "masterId": "169795599758131200"
+    },
+    {
+      "master": "@incognegro",
+      "title": "[Reach Heaven Through Violence] Inari",
+      "postedAt": 1797444943042,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1582823555379363985",
+      "players": [
+        "@nut_wizard as Ranmaru",
+        "@sussy_arata as Lin Shen",
+        "@xchronos as Xinghan",
+        "@kategeeper as Izumi",
+        "@starfir54 as Tomiko",
+        "@madrid222 as Tsuiho",
+        "@aehnomaly as Beryl",
+        "@emgry as Hiya",
+        "@honeydewmelons as Shenrui",
+        "@han69 as Garmir"
+      ],
+      "masterId": "118899054179516417"
+    },
+    {
+      "master": "@h4lcy0n_d4ys",
+      "title": "[Dust in the Wind]",
+      "postedAt": 1797484598248,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1582989881368649769",
+      "players": [
+        "@Kashif and Samum as Kashif and Samum",
+        "@someperson2094 as Homura",
+        "@Severin | Daemon as Severin Ryker",
+        "@Stealth | Raylin as Raylin",
+        "@Thyra-acetwinelf as Iseult Battery",
+        "@Suha Avanti as Suha Avanti"
+      ],
+      "masterId": "284550031674048524"
+    },
+    {
+      "master": "@nikolaim.",
+      "title": "[Heroes' End][Blood on the Streets] They Break All the Same",
+      "postedAt": 1797493550365,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1583027429268660255",
+      "players": [
+        "@mutemissy as Viliana",
+        "@sleepy_bernkastel as Asahi",
+        "@sussy_arata as Nora",
+        "@bookie as Nattigan"
+      ],
+      "masterId": "419689143443128321"
     }
   ]
 }
