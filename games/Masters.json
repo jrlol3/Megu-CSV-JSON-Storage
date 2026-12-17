@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797411652586,
+  "timestamp": 1797498054976,
   "masters": {
     "@desyov": {
       "username": "@desyov",
@@ -18,7 +18,7 @@
     "@incognegro": {
       "username": "@incognegro",
       "id": "118899054179516417",
-      "gameCount": 147,
+      "gameCount": 148,
       "tier": "GM: Reality Shaper - T3",
       "inGuild": true
     },
@@ -29,16 +29,16 @@
       "tier": "GM: World Builder - T2",
       "inGuild": true
     },
-    "@seraphim": {
-      "username": "@seraphim",
-      "id": "108744783031185408",
-      "gameCount": 137,
-      "tier": "GM: World Builder - T2",
-      "inGuild": true
-    },
     "@angrykitsu": {
       "username": "@angrykitsu",
       "id": "169795599758131200",
+      "gameCount": 138,
+      "tier": "GM: World Builder - T2",
+      "inGuild": true
+    },
+    "@seraphim": {
+      "username": "@seraphim",
+      "id": "108744783031185408",
       "gameCount": 137,
       "tier": "GM: World Builder - T2",
       "inGuild": true
@@ -124,8 +124,8 @@
       "username": "@brooms",
       "id": "140595221300772864",
       "gameCount": 46,
-      "tier": "GM: Storyteller - T1",
-      "inGuild": true
+      "tier": null,
+      "inGuild": false
     },
     "@mercurialcomet": {
       "username": "@mercurialcomet",
@@ -218,16 +218,16 @@
       "tier": "GM: Apprentice - T0",
       "inGuild": true
     },
-    "@sleepy_bernkastel": {
-      "username": "@sleepy_bernkastel",
-      "id": "308792711274692610",
-      "gameCount": 20,
-      "tier": "GM: Storyteller - T1",
-      "inGuild": true
-    },
     "@nikolaim.": {
       "username": "@nikolaim.",
       "id": "419689143443128321",
+      "gameCount": 21,
+      "tier": "GM: Storyteller - T1",
+      "inGuild": true
+    },
+    "@sleepy_bernkastel": {
+      "username": "@sleepy_bernkastel",
+      "id": "308792711274692610",
       "gameCount": 20,
       "tier": "GM: Storyteller - T1",
       "inGuild": true
@@ -428,6 +428,13 @@
       "tier": "GM: Storyteller - T1",
       "inGuild": true
     },
+    "@h4lcy0n_d4ys": {
+      "username": "@h4lcy0n_d4ys",
+      "id": "284550031674048524",
+      "gameCount": 4,
+      "tier": "GM: Apprentice - T0",
+      "inGuild": true
+    },
     "@lenpendragon": {
       "username": "@lenpendragon",
       "id": "95487748466544640",
@@ -466,13 +473,6 @@
     "@reggie7457": {
       "username": "@reggie7457",
       "id": "555561965951647754",
-      "gameCount": 3,
-      "tier": "GM: Apprentice - T0",
-      "inGuild": true
-    },
-    "@h4lcy0n_d4ys": {
-      "username": "@h4lcy0n_d4ys",
-      "id": "284550031674048524",
       "gameCount": 3,
       "tier": "GM: Apprentice - T0",
       "inGuild": true
