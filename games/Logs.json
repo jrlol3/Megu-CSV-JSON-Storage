@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797498054962,
+  "timestamp": 1797584457879,
   "logs": [
     {
       "master": "@desyov",
@@ -36328,6 +36328,21 @@
         "@bookie as Nattigan"
       ],
       "masterId": "419689143443128321"
+    },
+    {
+      "master": "@enderten",
+      "title": "[Heroes' End] Light Behind Dead Eyes",
+      "postedAt": 1797567529568,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1583337720535842847",
+      "players": [
+        "@eleesehn as Tsuki",
+        "@mutemissy as Lilly",
+        "@incognegro as Raulin",
+        "@hellion as Legacy",
+        "@akinotamashii as Kaelen",
+        "@soggy_saltine as Lindwa"
+      ],
+      "masterId": "206900071055228930"
     }
   ]
 }
