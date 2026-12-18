@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797505215626,
+  "timestamp": 1797591616762,
   "approvals": [
     {
       "user": "samikazuki",
@@ -8129,7 +8129,7 @@
       "user": "agentdj",
       "approver": "sleepy_bernkastel",
       "date": 1797375270354,
-      "character": "Mesmer(ize)"
+      "character": "Mesmer"
     },
     {
       "user": "aehnomaly",
@@ -8142,6 +8142,18 @@
       "approver": "sleepy_bernkastel",
       "date": 1797484338640,
       "character": "Alice Wright"
+    },
+    {
+      "user": "eleesehn",
+      "approver": "sleepy_bernkastel",
+      "date": 1797526441755,
+      "character": "Flame in a Blinding Blizzard"
+    },
+    {
+      "user": "incognegro",
+      "approver": "sleepy_bernkastel",
+      "date": 1797531842078,
+      "character": "Raulin of Sunfire"
     }
   ]
 }
