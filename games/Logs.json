@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797584457879,
+  "timestamp": 1797670856874,
   "logs": [
     {
       "master": "@desyov",
@@ -36343,6 +36343,50 @@
         "@soggy_saltine as Lindwa"
       ],
       "masterId": "206900071055228930"
+    },
+    {
+      "master": "@galen876",
+      "title": "[Heroes' End] The Memorial Cave",
+      "postedAt": 1797630506104,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1583601863272693972",
+      "players": [
+        "@someperson2094 as Selene",
+        "@xirozean as Ludo",
+        "@aehnomaly as Ichiro",
+        "@nikkimp as Erin",
+        "@fluffbet as Takano",
+        "@drafter42 as Arabella"
+      ],
+      "masterId": "413926319886303233"
+    },
+    {
+      "master": "@sleepy_bernkastel",
+      "title": "[Heroes' End] Strangers in the Woods",
+      "postedAt": 1797656658274,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1583711553423937659",
+      "players": [
+        "@missingpath as Felix",
+        "@hellion as Amos",
+        "@mutemissy as Lilly",
+        "@aehnomaly as Otto",
+        "@akinotamashii as Sika",
+        "@seraphim as Sylvie"
+      ],
+      "masterId": "308792711274692610"
+    },
+    {
+      "master": "@r10",
+      "title": "[Trouble in Paradise] Showdown at the Lady Luck Saloon",
+      "postedAt": 1797661257356,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1583730843371831316",
+      "players": [
+        "@billyscrannerx as Suha",
+        "@averysoftsheep as Ettawagezhig",
+        "@drafter42 as Ardia",
+        "@pidgeon as Charlie",
+        "@iamthorium as Creo Albaine"
+      ],
+      "masterId": "132288834560983040"
     }
   ]
 }
