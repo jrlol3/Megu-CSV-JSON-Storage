@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797670856860,
+  "timestamp": 1797757251867,
   "games": [
     {
       "title": "First Introductions",
@@ -29726,6 +29726,51 @@
       "time": "<t:1797678000:F>",
       "public": false,
       "creator": "= Datu Anahi = | Sammy"
+    },
+    {
+      "title": "502 BAD GATEWAY",
+      "postedAt": 1797697976725,
+      "link": "https://discord.com/channels/1169852846083153941/1170183705231376434/1583884855568244900",
+      "pings": [
+        "1170826716571238410"
+      ],
+      "time": "<t:1797721260:F>",
+      "public": true,
+      "creator": "Gyalwa Jigme「རྒྱལ་བ་འཇིགས་མེད་」"
+    },
+    {
+      "title": "Weapons of Permanence, Mannaz ᛗ",
+      "postedAt": 1797718781010,
+      "link": "https://discord.com/channels/1169852846083153941/1170183705231376434/1583972115063767112",
+      "pings": [
+        "1170826784862908661"
+      ],
+      "time": "<t:1797807540:F>",
+      "public": true,
+      "creator": "Gyalwa Jigme「རྒྱལ་བ་འཇིགས་མེད་」"
+    },
+    {
+      "title": "Heroes' End: Beyond the Realms of Death",
+      "postedAt": 1797729226201,
+      "link": "https://discord.com/channels/1169852846083153941/1170183705231376434/1584015925370421259",
+      "pings": [
+        "1170826716571238410",
+        "1170826784862908661"
+      ],
+      "time": "<t:1797735621:F>",
+      "public": true,
+      "creator": "= Vict☆ry ="
+    },
+    {
+      "title": "[Sugar Crash] Spectres of the Past",
+      "postedAt": 1797735978737,
+      "link": "https://discord.com/channels/1169852846083153941/1170183705231376434/1584044247559053364",
+      "pings": [
+        "1170826620869808248"
+      ],
+      "time": "<t:1798414200:F>",
+      "public": true,
+      "creator": "zzAki"
     }
   ]
 }
