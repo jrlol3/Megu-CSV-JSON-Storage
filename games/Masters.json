@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797670856887,
+  "timestamp": 1797757251889,
   "masters": {
     "@desyov": {
       "username": "@desyov",
@@ -67,7 +67,7 @@
     "@letiana": {
       "username": "@letiana",
       "id": "299015281853071360",
-      "gameCount": 82,
+      "gameCount": 84,
       "tier": "GM: Reality Shaper - T3",
       "inGuild": true
     },
@@ -124,8 +124,8 @@
       "username": "@brooms",
       "id": "140595221300772864",
       "gameCount": 46,
-      "tier": null,
-      "inGuild": false
+      "tier": "GM: Storyteller - T1",
+      "inGuild": true
     },
     "@mercurialcomet": {
       "username": "@mercurialcomet",
@@ -337,6 +337,13 @@
       "tier": "GM: Storyteller - T1",
       "inGuild": true
     },
+    "@akinotamashii": {
+      "username": "@akinotamashii",
+      "id": "80892297905963008",
+      "gameCount": 7,
+      "tier": "GM: Storyteller - T1",
+      "inGuild": true
+    },
     "@billyscrannerx": {
       "username": "@billyscrannerx",
       "id": "784244863528992788",
@@ -350,13 +357,6 @@
       "gameCount": 7,
       "tier": null,
       "inGuild": false
-    },
-    "@akinotamashii": {
-      "username": "@akinotamashii",
-      "id": "80892297905963008",
-      "gameCount": 6,
-      "tier": "GM: Storyteller - T1",
-      "inGuild": true
     },
     "@cursed6069": {
       "username": "@cursed6069",
