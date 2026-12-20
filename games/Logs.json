@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797670856874,
+  "timestamp": 1797757251877,
   "logs": [
     {
       "master": "@desyov",
@@ -36387,6 +36387,48 @@
         "@iamthorium as Creo Albaine"
       ],
       "masterId": "132288834560983040"
+    },
+    {
+      "master": "@letiana",
+      "title": "[Blood Money] Straw on the Camel's Back",
+      "postedAt": 1797709270890,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1583932226729410572",
+      "players": [
+        "@zacsper as Percy",
+        "@redhaart as Alyx",
+        "@squidlover23 as Franz",
+        "@aznrcmp as Lyssa",
+        "@solaceinfire as Melinoe"
+      ],
+      "masterId": "299015281853071360"
+    },
+    {
+      "master": "@letiana",
+      "title": "[Merchant's Scales] A Black Sheep",
+      "postedAt": 1797709727498,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1583934141882433609",
+      "players": [
+        "@xchronos as Xinghan",
+        "@rastamufasa as Zion",
+        "@averysoftsheep as Xu Yuanmin",
+        "@mutemissy as Selene"
+      ],
+      "masterId": "299015281853071360"
+    },
+    {
+      "master": "@akinotamashii",
+      "title": "[Sugar Crash] Sticky Circumstances",
+      "postedAt": 1797718680005,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1583971691418361927",
+      "players": [
+        "@iamthorium as Silas",
+        "@drdinocrusher as Lanelle",
+        "@eleesehn as Saki",
+        "@fluffbet as Sybil",
+        "@han69 as Dustin",
+        "@corsair_hellcat as Hannah"
+      ],
+      "masterId": "80892297905963008"
     }
   ]
 }
