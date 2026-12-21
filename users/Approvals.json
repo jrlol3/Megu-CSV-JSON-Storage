@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797764415391,
+  "timestamp": 1797850815676,
   "approvals": [
     {
       "user": "samikazuki",
@@ -8172,6 +8172,12 @@
       "approver": "starfir54",
       "date": 1797742705964,
       "character": "Mridula"
+    },
+    {
+      "user": "brooms",
+      "approver": "sirgabite",
+      "date": 1797811719593,
+      "character": "Madrigal"
     }
   ]
 }
