@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797757251877,
+  "timestamp": 1797843655420,
   "logs": [
     {
       "master": "@desyov",
@@ -36429,6 +36429,126 @@
         "@corsair_hellcat as Hannah"
       ],
       "masterId": "80892297905963008"
+    },
+    {
+      "master": "@pidgeon",
+      "title": "[Heroes' End] The fields of Prosperity",
+      "postedAt": 1797763267068,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1584158703115046984",
+      "players": [
+        "@soggy_saltine Amaranth",
+        "@honeydewmelons Azra",
+        "@nut_wizard Córdoba",
+        "@nikkimp Aile",
+        "@nikolaim. Noen",
+        "@seraphim Nasaya"
+      ],
+      "masterId": "153330975575769088"
+    },
+    {
+      "master": "@pidgeon",
+      "title": "[Heroes' End] Fall of Markensburg",
+      "postedAt": 1797763816395,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1584161007159480381",
+      "players": [
+        "@hellion Rajke",
+        "@zacsper Percy",
+        "@redhaart Alyx",
+        "@missingpath Felicity",
+        "@fluffbet Garnier",
+        "@celesteias Ladora",
+        "@honeydewmelons Azra",
+        "@emgry Alios",
+        "<@!206900071055228930> Bernhard"
+      ],
+      "masterId": "153330975575769088"
+    },
+    {
+      "master": "@2naf1sh",
+      "title": "502 BAD GATEWAY",
+      "postedAt": 1797779745956,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1584227820580769813",
+      "players": [
+        "@xavieremix as NULL",
+        "@eleesehn as Saki",
+        "@soggy_saltine as Jing",
+        "@someperson2094 as Nuni",
+        "@han69 as Samson"
+      ],
+      "masterId": "365605862615810049"
+    },
+    {
+      "master": "@rastamufasa",
+      "title": "[Heroes' End] Beast of Rocade",
+      "postedAt": 1797809949839,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1584354504848187524",
+      "players": [
+        "@emgry as Alois Wagner",
+        "@facinarose as Mervei",
+        "@missingpath as Gawain",
+        "@letiana as Estelle",
+        "@nikkimp as Aile Forrester",
+        "@viperalister as Elasandros Conchoille",
+        "@r10 as Sirius",
+        "@sirgabite as Apollo Marinelli"
+      ],
+      "masterId": "283019070578753536"
+    },
+    {
+      "master": "@rastamufasa",
+      "title": "[Heroes' End] The Birth of Hope",
+      "postedAt": 1797811141279,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1584359502109745164",
+      "players": [
+        "@hellion as Rajke",
+        "@missingpath as Gawain",
+        "@nut_wizard as Cordoba",
+        "@schwertaria as Yuel",
+        "@seraphim as Nasaya",
+        "@sirgabite as Apollo"
+      ],
+      "masterId": "283019070578753536"
+    },
+    {
+      "master": "@madrid222",
+      "title": "On Parole",
+      "postedAt": 1797815085048,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1584376043475701771",
+      "players": [
+        "@missingpath as Felicity",
+        "@honeydewmelons as Azra",
+        "@han69 as Absalom",
+        "@nikkimp as Aile"
+      ],
+      "masterId": "173539943426031616"
+    },
+    {
+      "master": "@nikolaim.",
+      "title": "[Heroes' End][Buried Vaults] Lost Chapters",
+      "postedAt": 1797833999348,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1584455375799848961",
+      "players": [
+        "@mutemissy as Viliana",
+        "@hangedmantarot as Shaw",
+        "@averysoftsheep as Taffeta",
+        "@someperson2094 as Sage"
+      ],
+      "masterId": "419689143443128321"
+    },
+    {
+      "master": "@rastamufasa",
+      "title": "[Heroes' End] Blood Stained Snow",
+      "postedAt": 1797836832075,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1584467257118036153",
+      "players": [
+        "@caelum_blue as Anri",
+        "@xchronos as Xinghan",
+        "@kategeeper as Izumi",
+        "@lenpendragon as Nanashi",
+        "@agentdj as Lyle",
+        "@letiana as Erin"
+      ],
+      "masterId": "283019070578753536"
     }
   ]
 }
