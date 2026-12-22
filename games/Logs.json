@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797843655420,
+  "timestamp": 1797930064986,
   "logs": [
     {
       "master": "@desyov",
@@ -36549,6 +36549,29 @@
         "@letiana as Erin"
       ],
       "masterId": "283019070578753536"
+    },
+    {
+      "master": "@rastamufasa",
+      "title": "[Heroes' End] The Descent",
+      "postedAt": 1797857101159,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1584552271818260582",
+      "players": [
+        "Apollo @sirgabite"
+      ],
+      "masterId": "283019070578753536"
+    },
+    {
+      "master": "@someperson2094",
+      "title": "[A Hero's Journey] Prison Built For a Brute",
+      "postedAt": 1797929205929,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1584854701143228497",
+      "players": [
+        "@drdinocrusher as Lanelle Silver",
+        "@han69 as Dustin Ryder",
+        "@ct777dice as Jackie",
+        "@aznrcmp as Elias (and Eugene!)"
+      ],
+      "masterId": "639884376171216906"
     }
   ]
 }
