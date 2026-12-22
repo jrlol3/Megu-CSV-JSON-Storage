@@ -1,5 +1,5 @@
 {
-  "timestamp": 1797850815676,
+  "timestamp": 1797937215638,
   "approvals": [
     {
       "user": "samikazuki",
@@ -8178,6 +8178,12 @@
       "approver": "sirgabite",
       "date": 1797811719593,
       "character": "Madrigal"
+    },
+    {
+      "user": "pachipo",
+      "approver": "sleepy_bernkastel",
+      "date": 1797925222269,
+      "character": "Shinarui Mei"
     }
   ]
 }
