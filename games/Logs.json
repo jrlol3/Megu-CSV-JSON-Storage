@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798102855880,
+  "timestamp": 1798189294604,
   "logs": [
     {
       "master": "@desyov",
@@ -36572,6 +36572,35 @@
         "@aznrcmp as Elias (and Eugene!)"
       ],
       "masterId": "639884376171216906"
+    },
+    {
+      "master": "@billyscrannerx",
+      "title": "[Saving The Shops] Jimmies Super Deluxe . . .",
+      "postedAt": 1798171174249,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1585869589835685929",
+      "players": [
+        "@hangedmantarot as Fintan Rootbound",
+        "@h4lcy0n_d4ys as Delilah Ashmead",
+        "@someperson2094 as Sage",
+        "@lenpendragon as Lady Iseult of Deleria",
+        "@corsair_hellcat as Hannah Van Helsing",
+        "@han69 as Dustin Ryder"
+      ],
+      "masterId": "784244863528992788"
+    },
+    {
+      "master": "@incognegro",
+      "title": "[Heroes' End] [The Art of War] Extraction: Aria",
+      "postedAt": 1798185762427,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1585930777089286144",
+      "players": [
+        "@schwertaria as Aria",
+        "@honeydewmelons as Shenrui",
+        "@averysoftsheep as Yuanmin",
+        "@drafter42 as Lyra",
+        "@eleesehn as Saki"
+      ],
+      "masterId": "118899054179516417"
     }
   ]
 }
