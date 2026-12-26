@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798189294604,
+  "timestamp": 1798275656664,
   "logs": [
     {
       "master": "@desyov",
@@ -36601,6 +36601,64 @@
         "@eleesehn as Saki"
       ],
       "masterId": "118899054179516417"
+    },
+    {
+      "master": "@pidgeon",
+      "title": "[Heroes' End] Feast of Anarchy",
+      "postedAt": 1798238601303,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1586152399398113364",
+      "players": [
+        "@mutemissy Natalia",
+        "@paradigm.42 Jaith",
+        "@hellion Rajke",
+        "@sleepy_bernkastel Theodore",
+        "<@!206900071055228930>. Bernhard",
+        "@aznrcmp Lyssa"
+      ],
+      "masterId": "153330975575769088"
+    },
+    {
+      "master": "@seraphim",
+      "title": "[The Sound of Static] A Song's Rebuke",
+      "postedAt": 1798242301001,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1586167917056368712",
+      "players": [
+        "@sleepy_bernkastel as Poppy",
+        "@missingpath as Quincy",
+        "@emgry as Valerie",
+        "@eleesehn as Valissa",
+        "@akinotamashii as Penny",
+        "@mutemissy as Maria"
+      ],
+      "masterId": "108744783031185408"
+    },
+    {
+      "master": "@seraphim",
+      "title": "[Dawnchasers] The First Chapter",
+      "postedAt": 1798242448679,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1586168536462528754",
+      "players": [
+        "@oleamollevampie as Madeline",
+        "@aehnomaly as Kaneko",
+        "@akinotamashii as Hibiscus",
+        "@xchronos as Moonwisp"
+      ],
+      "masterId": "108744783031185408"
+    },
+    {
+      "master": "@billyscrannerx",
+      "title": "[Saving The Shops] The Scorpion Stinger Apples . . .",
+      "postedAt": 1798256910480,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1586229193652310047",
+      "players": [
+        "@Mesmer as Mesmer(ize)",
+        "@Creo 🐱  | Thorium as Creo Albaine",
+        "@Madrigal | Brooms as Madrigal",
+        "@Severin | Daemon as Severin Ryker",
+        "@Ardia as Ardia Dispa",
+        "@Homura | SomePerson as Homura「炎」"
+      ],
+      "masterId": "784244863528992788"
     }
   ]
 }
