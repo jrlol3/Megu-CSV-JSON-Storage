@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798189294656,
+  "timestamp": 1798275656674,
   "masters": {
     "@desyov": {
       "username": "@desyov",
@@ -15,6 +15,13 @@
       "tier": "GM: Reality Shaper - T3",
       "inGuild": true
     },
+    "@pidgeon": {
+      "username": "@pidgeon",
+      "id": "153330975575769088",
+      "gameCount": 149,
+      "tier": "GM: World Builder - T2",
+      "inGuild": true
+    },
     "@incognegro": {
       "username": "@incognegro",
       "id": "118899054179516417",
@@ -22,10 +29,10 @@
       "tier": "GM: Reality Shaper - T3",
       "inGuild": true
     },
-    "@pidgeon": {
-      "username": "@pidgeon",
-      "id": "153330975575769088",
-      "gameCount": 148,
+    "@seraphim": {
+      "username": "@seraphim",
+      "id": "108744783031185408",
+      "gameCount": 139,
       "tier": "GM: World Builder - T2",
       "inGuild": true
     },
@@ -33,13 +40,6 @@
       "username": "@angrykitsu",
       "id": "169795599758131200",
       "gameCount": 138,
-      "tier": "GM: World Builder - T2",
-      "inGuild": true
-    },
-    "@seraphim": {
-      "username": "@seraphim",
-      "id": "108744783031185408",
-      "gameCount": 137,
       "tier": "GM: World Builder - T2",
       "inGuild": true
     },
@@ -302,6 +302,13 @@
       "tier": "GM: Storyteller - T1",
       "inGuild": true
     },
+    "@billyscrannerx": {
+      "username": "@billyscrannerx",
+      "id": "784244863528992788",
+      "gameCount": 9,
+      "tier": "GM: Apprentice - T0",
+      "inGuild": true
+    },
     "@jrlol3megu": {
       "username": "@jrlol3megu",
       "id": "464911746088304650",
@@ -314,13 +321,6 @@
       "id": "404317967585640451",
       "gameCount": 9,
       "tier": null,
-      "inGuild": true
-    },
-    "@billyscrannerx": {
-      "username": "@billyscrannerx",
-      "id": "784244863528992788",
-      "gameCount": 8,
-      "tier": "GM: Apprentice - T0",
       "inGuild": true
     },
     "@paradigm.42": {
