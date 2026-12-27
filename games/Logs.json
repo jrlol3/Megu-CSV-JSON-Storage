@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798275656664,
+  "timestamp": 1798362054743,
   "logs": [
     {
       "master": "@desyov",
@@ -36659,6 +36659,35 @@
         "@Homura | SomePerson as Homura「炎」"
       ],
       "masterId": "784244863528992788"
+    },
+    {
+      "master": "@pidgeon",
+      "title": "[Heroes' End] A safe and peaceful day at Wimcomb",
+      "postedAt": 1798326327951,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1586520351628591218",
+      "players": [
+        "@kategeeper Merlin",
+        "@asimplehatter Frederick",
+        "@leplep Reginn",
+        "@mutemissy Natalia",
+        "@han69 Renard",
+        "@nikolaim. Noen"
+      ],
+      "masterId": "153330975575769088"
+    },
+    {
+      "master": "@incognegro",
+      "title": "[Heroes' End] [The Art of War] The Fourth Peril",
+      "postedAt": 1798330512636,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1586537903469760574",
+      "players": [
+        "@schwertaria as Aria",
+        "@madrid222 as Tsuiho",
+        "@honeydewmelons as Shenrui",
+        "@emgry as Hiya",
+        "@averysoftsheep as Yuanmin"
+      ],
+      "masterId": "118899054179516417"
     }
   ]
 }
