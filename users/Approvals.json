@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798369215496,
+  "timestamp": 1798455615704,
   "approvals": [
     {
       "user": "samikazuki",
@@ -8184,6 +8184,24 @@
       "approver": "sleepy_bernkastel",
       "date": 1797925222269,
       "character": "Shinarui Mei"
+    },
+    {
+      "user": "averysoftsheep",
+      "approver": "sleepy_bernkastel",
+      "date": 1798408515658,
+      "character": "Angrboða"
+    },
+    {
+      "user": "nikkimp",
+      "approver": "sleepy_bernkastel",
+      "date": 1798409510380,
+      "character": "Lei Yuanshao"
+    },
+    {
+      "user": "samikazuki",
+      "approver": "sirgabite",
+      "date": 1798410801662,
+      "character": "Kenna of Sunfire"
     }
   ]
 }
