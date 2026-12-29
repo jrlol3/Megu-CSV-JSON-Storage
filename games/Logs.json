@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798448451092,
+  "timestamp": 1798534856225,
   "logs": [
     {
       "master": "@desyov",
@@ -36810,6 +36810,37 @@
         "@agentdj as Nyx"
       ],
       "masterId": "639884376171216906"
+    },
+    {
+      "master": "@solotic.",
+      "title": "Heroes' End: Endless Hunger",
+      "postedAt": 1798487940118,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1587198202187358483",
+      "players": [
+        "@xchronos as Xinghan",
+        "@kategeeper as Izumi",
+        "@nikolaim. as Sterling",
+        "@aznrcmp as Rococo",
+        "@schwertaria as Féin",
+        "@soggy_saltine as Jing",
+        "@sirgabite as Apollo"
+      ],
+      "masterId": "384371410576998401"
+    },
+    {
+      "master": "@akinotamashii",
+      "title": "[Sugar Crash] Operation: Specimen Extraction",
+      "postedAt": 1798507370132,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1587279697572536404",
+      "players": [
+        "@han69 as Dustin",
+        "@squidlover23 as Victor",
+        "@bookie as Briar",
+        "@maxfish as Ciro",
+        "@daemon.exe as Severin",
+        "@agentdj as Nyx"
+      ],
+      "masterId": "80892297905963008"
     }
   ]
 }
