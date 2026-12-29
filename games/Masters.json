@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798448451106,
+  "timestamp": 1798534856240,
   "masters": {
     "@desyov": {
       "username": "@desyov",
@@ -148,18 +148,18 @@
       "tier": "GM: Storyteller - T1",
       "inGuild": true
     },
+    "@solotic.": {
+      "username": "@solotic.",
+      "id": "384371410576998401",
+      "gameCount": 39,
+      "tier": "GM: Storyteller - T1",
+      "inGuild": true
+    },
     "@mike_miguel_michael": {
       "username": "@mike_miguel_michael",
       "id": "178284834978791425",
       "gameCount": 39,
       "tier": "GM: World Builder - T2",
-      "inGuild": true
-    },
-    "@solotic.": {
-      "username": "@solotic.",
-      "id": "384371410576998401",
-      "gameCount": 38,
-      "tier": "GM: Storyteller - T1",
       "inGuild": true
     },
     "@xirozean": {
@@ -295,6 +295,13 @@
       "tier": "GM: Storyteller - T1",
       "inGuild": true
     },
+    "@akinotamashii": {
+      "username": "@akinotamashii",
+      "id": "80892297905963008",
+      "gameCount": 10,
+      "tier": "GM: Storyteller - T1",
+      "inGuild": true
+    },
     "@solaceinfire": {
       "username": "@solaceinfire",
       "id": "151914442035036160",
@@ -307,13 +314,6 @@
       "id": "784244863528992788",
       "gameCount": 9,
       "tier": "GM: Apprentice - T0",
-      "inGuild": true
-    },
-    "@akinotamashii": {
-      "username": "@akinotamashii",
-      "id": "80892297905963008",
-      "gameCount": 9,
-      "tier": "GM: Storyteller - T1",
       "inGuild": true
     },
     "@jrlol3megu": {
