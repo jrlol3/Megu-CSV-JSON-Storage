@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798621260217,
+  "timestamp": 1798646649390,
   "masters": {
     "@desyov": {
       "username": "@desyov",
@@ -148,18 +148,18 @@
       "tier": "GM: Storyteller - T1",
       "inGuild": true
     },
-    "@solotic.": {
-      "username": "@solotic.",
-      "id": "384371410576998401",
-      "gameCount": 39,
-      "tier": "GM: Storyteller - T1",
-      "inGuild": true
-    },
     "@mike_miguel_michael": {
       "username": "@mike_miguel_michael",
       "id": "178284834978791425",
       "gameCount": 39,
       "tier": "GM: World Builder - T2",
+      "inGuild": true
+    },
+    "@solotic.": {
+      "username": "@solotic.",
+      "id": "384371410576998401",
+      "gameCount": 39,
+      "tier": "GM: Storyteller - T1",
       "inGuild": true
     },
     "@xirozean": {
@@ -288,13 +288,6 @@
       "tier": null,
       "inGuild": false
     },
-    "@iamthorium": {
-      "username": "@iamthorium",
-      "id": "220960630692118528",
-      "gameCount": 10,
-      "tier": "GM: Storyteller - T1",
-      "inGuild": true
-    },
     "@akinotamashii": {
       "username": "@akinotamashii",
       "id": "80892297905963008",
@@ -309,16 +302,23 @@
       "tier": "GM: Storyteller - T1",
       "inGuild": true
     },
-    "@billyscrannerx": {
-      "username": "@billyscrannerx",
-      "id": "784244863528992788",
-      "gameCount": 9,
-      "tier": "GM: Apprentice - T0",
+    "@iamthorium": {
+      "username": "@iamthorium",
+      "id": "220960630692118528",
+      "gameCount": 10,
+      "tier": "GM: Storyteller - T1",
       "inGuild": true
     },
     "@jrlol3megu": {
       "username": "@jrlol3megu",
       "id": "464911746088304650",
+      "gameCount": 9,
+      "tier": "GM: Apprentice - T0",
+      "inGuild": true
+    },
+    "@billyscrannerx": {
+      "username": "@billyscrannerx",
+      "id": "784244863528992788",
       "gameCount": 9,
       "tier": "GM: Apprentice - T0",
       "inGuild": true
@@ -393,27 +393,6 @@
       "tier": null,
       "inGuild": false
     },
-    "@h4lcy0n_d4ys": {
-      "username": "@h4lcy0n_d4ys",
-      "id": "284550031674048524",
-      "gameCount": 4,
-      "tier": "GM: Apprentice - T0",
-      "inGuild": true
-    },
-    "@facinarose": {
-      "username": "@facinarose",
-      "id": "194955560276197377",
-      "gameCount": 4,
-      "tier": "GM: Apprentice - T0",
-      "inGuild": true
-    },
-    "@lenpendragon": {
-      "username": "@lenpendragon",
-      "id": "95487748466544640",
-      "gameCount": 4,
-      "tier": "GM: Apprentice - T0",
-      "inGuild": true
-    },
     "@rayhammer": {
       "username": "@rayhammer",
       "id": "200273794969894912",
@@ -428,11 +407,32 @@
       "tier": "GM: Storyteller - T1",
       "inGuild": true
     },
+    "@facinarose": {
+      "username": "@facinarose",
+      "id": "194955560276197377",
+      "gameCount": 4,
+      "tier": "GM: Apprentice - T0",
+      "inGuild": true
+    },
     "@sawzie": {
       "username": "@sawzie",
       "id": "66337541518790656",
       "gameCount": 4,
       "tier": "GM: Storyteller - T1",
+      "inGuild": true
+    },
+    "@h4lcy0n_d4ys": {
+      "username": "@h4lcy0n_d4ys",
+      "id": "284550031674048524",
+      "gameCount": 4,
+      "tier": "GM: Apprentice - T0",
+      "inGuild": true
+    },
+    "@lenpendragon": {
+      "username": "@lenpendragon",
+      "id": "95487748466544640",
+      "gameCount": 4,
+      "tier": "GM: Apprentice - T0",
       "inGuild": true
     },
     "@leplep": {
