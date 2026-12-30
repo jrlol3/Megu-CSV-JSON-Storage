@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798534856225,
+  "timestamp": 1798621260203,
   "logs": [
     {
       "master": "@desyov",
@@ -36841,6 +36841,30 @@
         "@agentdj as Nyx"
       ],
       "masterId": "80892297905963008"
+    },
+    {
+      "master": "@missingpath",
+      "title": "[The Epic of Scales] One of one Thousand",
+      "postedAt": 1798567389659,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1587531437714841651",
+      "players": [
+        "@enderten as Sophron"
+      ],
+      "masterId": "181544205796114433"
+    },
+    {
+      "master": "@rastamufasa",
+      "title": "Heroes' End - Dreadlan Trials: With Friends Like These",
+      "postedAt": 1798583799730,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1587600266541408357",
+      "players": [
+        "@nut_wizard as Cordoba",
+        "@letiana as Erin",
+        "@oleamollevampie as Rue",
+        "@seraphim as Esmon",
+        "@sirgabite as Apollo"
+      ],
+      "masterId": "283019070578753536"
     }
   ]
 }
