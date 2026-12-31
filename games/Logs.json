@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798646649390,
+  "timestamp": 1798704056037,
   "logs": [
     {
       "master": "@desyov",
@@ -36865,6 +36865,49 @@
         "@sirgabite as Apollo"
       ],
       "masterId": "283019070578753536"
+    },
+    {
+      "master": "@angrykitsu",
+      "title": "[Silence of the Soga] Empty Throne",
+      "postedAt": 1798656334454,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1587904499224285250",
+      "players": [
+        "@galen876 as Uto Masahide",
+        "@fluffbet as Takano Akiyama",
+        "@solaceinfire as Mizuki",
+        "@aehnomaly as Kaneko Ichiro",
+        "@oleamollevampie as Chieko"
+      ],
+      "masterId": "169795599758131200"
+    },
+    {
+      "master": "@iamthorium",
+      "title": "[The Earth Quakes] A Rock and a Hard Place",
+      "postedAt": 1798689895250,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1588045263405318320",
+      "players": [
+        "@ct777dice as Jackie of Ironfern",
+        "@brooms as Thyreos",
+        "@caelum_blue as Morgana",
+        "@fluffbet as Sybil",
+        "@aehnomaly as Kaneko"
+      ],
+      "masterId": "220960630692118528"
+    },
+    {
+      "master": "@akinotamashii",
+      "title": "[Sugar Crash] My Perfect Specimen",
+      "postedAt": 1798698085686,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1588079616583794873",
+      "players": [
+        "@han69 as Dustin",
+        "@drdinocrusher as Lanelle",
+        "@eleesehn as Elodie",
+        "@maxfish as Ciro",
+        "@daemon.exe as Severin",
+        "@corsair_hellcat as Hannah"
+      ],
+      "masterId": "80892297905963008"
     }
   ]
 }
