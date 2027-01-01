@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798704073900,
+  "timestamp": 1798790477144,
   "approvals": [
     {
       "user": "samikazuki",
@@ -8202,6 +8202,18 @@
       "approver": "sirgabite",
       "date": 1798410801662,
       "character": "Kenna of Sunfire"
+    },
+    {
+      "user": ".ganondoof",
+      "approver": "sleepy_bernkastel",
+      "date": 1798758468024,
+      "character": "Zurvan"
+    },
+    {
+      "user": "2naf1sh",
+      "approver": "sleepy_bernkastel",
+      "date": 1798758545346,
+      "character": "Kobayashi Chitose「小林 千歳」"
     }
   ]
 }
