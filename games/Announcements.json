@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798790458725,
+  "timestamp": 1798876856761,
   "games": [
     {
       "title": "First Introductions",
@@ -30313,6 +30313,17 @@
       "time": "<t:1799542800:F>",
       "public": true,
       "creator": "==Xiang Shinan's Corpse=="
+    },
+    {
+      "title": "[The War in Terra] Jacob's Ladder",
+      "postedAt": 1798833888725,
+      "link": "https://discord.com/channels/1169852846083153941/1170183705231376434/1588649215813230657",
+      "pings": [
+        "1170826716571238410"
+      ],
+      "time": "<t:1798848000:F>",
+      "public": true,
+      "creator": "Ser Víðarr, Ser Masterpiece"
     }
   ]
 }

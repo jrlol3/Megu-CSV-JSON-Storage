@@ -1,5 +1,5 @@
 {
-  "timestamp": 1798790458725,
+  "timestamp": 1798876856761,
   "logs": [
     {
       "master": "@desyov",
@@ -36935,6 +36935,66 @@
         "@r10 as Sirius"
       ],
       "masterId": "118899054179516417"
+    },
+    {
+      "master": "@brooms",
+      "title": "[Out of My Depth] A Troubling Bubbling",
+      "postedAt": 1798842886975,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1588686957209329735",
+      "players": [
+        "@oleamollevampie as Chieko",
+        "@akinotamashii as Kimoto",
+        "@angrykitsu as Sara",
+        "@aehnomaly as Ichirō",
+        "@eleesehn as Elodie",
+        "@enderten as Sophron"
+      ],
+      "masterId": "140595221300772864"
+    },
+    {
+      "master": "@letiana",
+      "title": "The Mooch of It All",
+      "postedAt": 1798846184778,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1588700789197504596",
+      "players": [
+        "@redhaart as Alyx",
+        "@zacsper as Percival",
+        "@schwertaria as Yuel",
+        "@han69 as Renard",
+        "@aznrcmp as Lyssa",
+        "@galen876 as Burkhardt"
+      ],
+      "masterId": "299015281853071360"
+    },
+    {
+      "master": "@seraphim",
+      "title": "[The Horrors of Smoke and Coal] Project Evalkina",
+      "postedAt": 1798847215619,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1588705112858304636",
+      "players": [
+        "@akinotamashii as Penny",
+        "@eleesehn as Valissa",
+        "@emgry as Valerie Knight",
+        "@sussy_arata as Aston",
+        "@sleepy_bernkastel as Poppy",
+        "@iamthorium as Gadget"
+      ],
+      "masterId": "108744783031185408"
+    },
+    {
+      "master": "@seraphim",
+      "title": "[The Horrors of Smoke and Coal] Subject Anthracite",
+      "postedAt": 1798847375670,
+      "link": "https://discord.com/channels/1169852846083153941/1170946931791515659/1588705784160592046",
+      "players": [
+        "@eleesehn as Valissa",
+        "@akinotamashii as Penny",
+        "@xavieremix as Null",
+        "@sussy_arata as Aston",
+        "@emgry as Valerie",
+        "@iamthorium as Gadget"
+      ],
+      "masterId": "108744783031185408"
     }
   ]
 }
